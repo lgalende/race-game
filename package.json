@@ -2,12 +2,22 @@
   "name": "@mdd/racing",
   "version": "0.0.1",
   "private": true,
+  "scripts": {
+    "prepare": "yarn build",
+    "build": "yarn workspaces run build",
+    "test": "yarn workspaces run test"
+  },
   "workspaces": {
     "packages": [
       "v0",
       "v1",
       "v2",
-      "v3"
-    ]
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v7"
+    ],
+    "nohoist": ["**/hardhat", "**/hardhat/**"]
   }
 }

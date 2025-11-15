@@ -1,6 +1,11 @@
 {
   "name": "@mdd/v0-racing",
   "version": "0.0.1",
+  "scripts": {
+    "build": "yarn compile",
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
   "devDependencies": {
     "@nomicfoundation/hardhat-ethers": "^4.0.2",
     "@nomicfoundation/hardhat-ethers-chai-matchers": "^3.0.0",

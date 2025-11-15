@@ -18,3 +18,13 @@ types
 
 # Hardhat coverage reports
 coverage
+/coverage.json
+
+# TypeChain files
+typechain
+typechain-types
+
+# Hardhat Ignition default folder for deployments against a local node
+ignition/deployments/chain-31337
+
+.env
