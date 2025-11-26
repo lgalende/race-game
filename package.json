@@ -16,8 +16,15 @@
       "v4",
       "v5",
       "v6",
-      "v7"
+      "v7",
+      "v8",
+      "v9"
     ],
-    "nohoist": ["**/hardhat", "**/hardhat/**"]
+    "nohoist": [
+      "**/hardhat",
+      "**/hardhat/**",
+      "**/@openzeppelin/hardhat-upgrades",
+      "**/@openzeppelin/hardhat-upgrades/**"
+    ]
   }
 }
